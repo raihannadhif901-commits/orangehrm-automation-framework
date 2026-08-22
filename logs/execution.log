@@ -1,0 +1,26 @@
+2026-08-22 21:33:52 [main] DEBUG com.orangehrm.tests.LoginTest - Membuka browser: chrome
+2026-08-22 21:34:01 [main] INFO  com.orangehrm.tests.LoginTest - Navigasi ke URL: https://opensource-demo.orangehrmlive.com/
+2026-08-22 21:34:08 [main] INFO  com.orangehrm.listeners.TestListener - ========== Memulai Test: testValidLogin ==========
+2026-08-22 21:34:08 [main] INFO  com.orangehrm.tests.LoginTest - Menginput username valid
+2026-08-22 21:34:08 [main] INFO  com.orangehrm.tests.LoginTest - Menginput password
+2026-08-22 21:34:10 [main] INFO  com.orangehrm.tests.LoginTest - Valid login berhasil terverifikasi
+2026-08-22 21:34:10 [main] INFO  com.orangehrm.listeners.TestListener - >>> Test PASSED: testValidLogin
+2026-08-22 21:34:10 [main] DEBUG com.orangehrm.tests.LoginTest - Menutup browser
+2026-08-22 21:34:11 [main] DEBUG com.orangehrm.tests.LoginTest - Membuka browser: chrome
+2026-08-22 21:34:13 [main] INFO  com.orangehrm.tests.LoginTest - Navigasi ke URL: https://opensource-demo.orangehrmlive.com/
+2026-08-22 21:34:20 [main] INFO  com.orangehrm.listeners.TestListener - ========== Memulai Test: testInvalidLogin ==========
+2026-08-22 21:34:20 [main] INFO  com.orangehrm.tests.LoginTest - Menginput username yang salah
+2026-08-22 21:34:20 [main] INFO  com.orangehrm.tests.LoginTest - Menginput password yang salah
+2026-08-22 21:34:22 [main] INFO  com.orangehrm.tests.LoginTest - Invalid login berhasil divalidasi dengan pesan error: Invalid credentials
+2026-08-22 21:34:22 [main] INFO  com.orangehrm.listeners.TestListener - >>> Test PASSED: testInvalidLogin
+2026-08-22 21:34:22 [main] DEBUG com.orangehrm.tests.LoginTest - Menutup browser
+2026-08-22 21:34:23 [main] DEBUG com.orangehrm.tests.EmployeeTest - Membuka browser: chrome
+2026-08-22 21:34:25 [main] INFO  com.orangehrm.tests.EmployeeTest - Navigasi ke URL: https://opensource-demo.orangehrmlive.com/
+2026-08-22 21:34:31 [main] INFO  com.orangehrm.listeners.TestListener - ========== Memulai Test: testSearchEmployee ==========
+2026-08-22 21:34:31 [main] INFO  com.orangehrm.tests.EmployeeTest - Melakukan login terlebih dahulu
+2026-08-22 21:34:32 [main] INFO  com.orangehrm.tests.EmployeeTest - Membuka menu PIM (Employee Management)
+2026-08-22 21:34:35 [main] INFO  com.orangehrm.tests.EmployeeTest - Melakukan klik tombol Search untuk memuat daftar employee
+2026-08-22 21:34:37 [main] INFO  com.orangehrm.tests.EmployeeTest - Daftar employee berhasil ditampilkan
+2026-08-22 21:34:37 [main] INFO  com.orangehrm.listeners.TestListener - >>> Test PASSED: testSearchEmployee
+2026-08-22 21:34:37 [main] DEBUG com.orangehrm.tests.EmployeeTest - Menutup browser
+2026-08-22 21:34:38 [main] INFO  com.orangehrm.listeners.TestListener - Semua test selesai dieksekusi. Menyusun ExtentReport...
